@@ -1,0 +1,47 @@
+/* src/styles/HomePage.module.css */
+
+.attractionsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /*grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));*/
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.attractionCard {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.attractionCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.attractionCard img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.attractionCard h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+}
+
+.attractionCard a {
+  display: inline-block;
+  margin-top: 8px;
+  text-decoration: none;
+  color: #0070f3;
+  font-weight: bold;
+}
+
+.attractionCard a:hover {
+  text-decoration: underline;
+}
