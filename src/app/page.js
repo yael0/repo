@@ -3,16 +3,17 @@ import AttractionsList from './components/AttractionsList';
 
 export default async function HomePage() {
   const attractions = await getAttractions();
-  console.log('Total attractions:', attractions.length);
 
+  const safeAttractions = Array.isArray(attractions) ? attractions : [];
 
   return (
     <div>
-      <h2>אטרקציות זמינות</h2>
-      {attractions.length === 0 ? (
+      <h2>אטרקציות זמינות לתצוגה</h2>
+
+      {safeAttractions.length === 0 ? (
         <p>לא נמצאו אטרקציות</p>
       ) : (
-        <AttractionsList attractions={attractions} />
+        <AttractionsList attractions={safeAttractions} />
       )}
     </div>
   );
