@@ -9,6 +9,7 @@ export default async function HomePage() {
   return (
     <div>
       <h2>אטרקציות זמינות לתצוגה</h2>
+      <h1 className="text-red-500 text-3xl">TEST</h1>
 
       {safeAttractions.length === 0 ? (
         <p>לא נמצאו אטרקציות</p>
